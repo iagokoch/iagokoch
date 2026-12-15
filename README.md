@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Iago Koch</h1>
-<h3 align="center">Backend developer · Java/Spring Boot · Python · Node.js/TypeScript — shipping systems that run in production</h3>
+<h3 align="center">Backend developer · Java, Spring Boot and PostgreSQL</h3>
 
 - 💼 Infrastructure & Technical Support Analyst at **Anagê Imóveis** (Joinville/SC) since 2025, where I also build the internal tools the team uses every day
 - 🎓 Software Engineering student at Católica SC (expected 2027)
@@ -8,12 +8,13 @@
 
 ### 🔧 Featured projects
 
-| Project | What it is | Stack |
+| Project | Problem I solved | Stack |
 |---|---|---|
-| [DentAgenda](https://github.com/iagokoch/DentAgenda) | Scheduling system for a real dental clinic. I designed the API contract and PostgreSQL schema (GiST exclusion constraints block double-booking) and built auth with JWT + rotating refresh tokens. 628 backend tests against real Postgres. | Node.js, TypeScript, Express, Prisma, PostgreSQL, React |
-| [Monitoolring](https://github.com/iagokoch/horangotango) | Tool-lending system for a makerspace. Backend developer on a 6-person team: Spring Security/JWT auth, checkout/return flows and the overdue-blocking rule, tested with JUnit + Testcontainers. | Java 21, Spring Boot 3, PostgreSQL, Liquibase |
-| [email-to-ticket-automation](https://github.com/iagokoch/email-to-ticket-automation) | Runs in production at Anagê: turns job-closing emails into Tiflux tickets. 6 isolated modules; merges gated by lint, tests and CodeQL. | Python, Microsoft Graph API, pytest, GitHub Actions |
-| TIflux Dashboard *(private, in use at Anagê)* | Ticket, SLA and per-technician metrics for IT and leadership, with Entra ID login and 204 automated tests. | FastAPI, PostgreSQL, React, Prometheus, Grafana |
+| [Monitoolring](https://github.com/iagokoch/horangotango) | A loan read could show an active loan alongside its return checklist. I kept both reads on the same PostgreSQL snapshot and verified the fix with Testcontainers. [Fix and tests](https://github.com/iagokoch/horangotango/pull/32) | Java 21, Spring Boot, PostgreSQL |
+| [Portfolio backend](https://github.com/iagokoch/Portfolio) | I made the contact form save messages before sending notifications in the background. A failed email or Telegram delivery leaves the message saved and the other channel can still send. [How it works](https://github.com/iagokoch/Portfolio#notificações-de-contato) | Java 21, Spring Boot, PostgreSQL |
+| [DentAgenda](https://github.com/iagokoch/DentAgenda) | The clinic could select times that the booking API rejected. I aligned the available slots with the clinic's five-minute booking rule and preserved the patient booking flow. [Fix and tests](https://github.com/iagokoch/DentAgenda/pull/26) | Node.js, TypeScript, PostgreSQL, React |
+| [email-to-ticket-automation](https://github.com/iagokoch/email-to-ticket-automation) | Job-closing emails now create Tiflux tickets automatically. The automation runs in production at Anagê and saves about 10 minutes of manual work per ticket. | Python, Microsoft Graph API, pytest |
+| TIflux Dashboard *(internal at Anagê)* | I built a dashboard for IT and leadership that cut the time needed to prepare ticket and SLA metrics from a week or more to about two days. | FastAPI, PostgreSQL, React, Grafana |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
